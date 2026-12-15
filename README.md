@@ -1,8 +1,8 @@
-# Hi, I'm Vishnupriyan 👋
+# Hi, I'm Vishnupriyan
 
-🎓 Electronics Engineering Student | VLSI & Software Development
+Electronics Engineering Student | VLSI & Software Development
 
-## 🔧 Technical Skills
+##  Technical Skills
 
 ### VLSI & Digital Design
 - Verilog
@@ -23,18 +23,17 @@
 - AI / Machine Learning
 - Software Development
 
-## 🚀 Projects
+## Projects
 
-- 🔢 Booth Multiplier — Verilog
-- 🖥️ Simple RISC Processor — Verilog
-- 🔌 SPI Master Controller — Verilog
-- 🤖 Exoplanet Transit Detection — Machine Learning
-- 🔧 Arduino Projects
+-  Booth Multiplier — Verilog
+-  Simple RISC Processor — Verilog
+-  SPI Master Controller — Verilog
 
-## 🎯 Career Interests
+
+##Career Interests
 
 VLSI Design • Design Verification • Software Development • AI/ML
 
-## 📫 Connect With Me
+## Connect With Me
 
 - LinkedIn: www.linkedin.com/in/vishnupriyan-m
